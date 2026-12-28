@@ -5,9 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.0.126-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
+## [2.0.126] - 2026-12-28
+### Changed
+- Internal updates.
 
 ## [2.0.125] - 2026-12-21
 ### Changed
@@ -534,7 +534,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Initial release.
 
-[2.0.126-alpha]: https://github.com/Automattic/i18n-loader-webpack-plugin/compare/v2.0.125...v2.0.126-alpha
+[2.0.126]: https://github.com/Automattic/i18n-loader-webpack-plugin/compare/v2.0.125...v2.0.126
 [2.0.125]: https://github.com/Automattic/i18n-loader-webpack-plugin/compare/v2.0.124...v2.0.125
 [2.0.124]: https://github.com/Automattic/i18n-loader-webpack-plugin/compare/v2.0.123...v2.0.124
 [2.0.123]: https://github.com/Automattic/i18n-loader-webpack-plugin/compare/v2.0.122...v2.0.123
